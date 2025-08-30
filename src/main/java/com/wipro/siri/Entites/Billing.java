@@ -1,4 +1,4 @@
-package com.example.user.Entites;
+package com.wipro.siri.Entites;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
